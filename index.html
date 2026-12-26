@@ -360,7 +360,7 @@ function draw(){
   lab(say(probe),Math.min(Math.max(X(probe),L+100),R-100),14,'#fff');
  }
 }
-const presets=[['BODIPY ~500 nm',500],['aza-BODIPY ~650 nm',650],['SWIR target',1080]];
+const presets=[['BODIPY ~500 nm',500],['aza-BODIPY ~850 nm',850],['SWIR target',1080]];
 fill('pre',presets,p=>`<button type="button" class="btn" data-n="${p[1]}">${p[0]}</button>`);
 let run=0;
 function setPeak(n){
