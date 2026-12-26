@@ -4,255 +4,259 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saswat Kumar Parija</title>
-<meta name="claude:search" content="A one-page academic website for a PhD student in synthetic organic chemistry who designs short-wave infrared dyes. It has a dark opening band with an illustrated absorption and emission spectrum running from visible light into the infrared, then sections on research, experience, presentations, awards, skills and contact. A personal homepage or online CV for a chemistry researcher.">
+<meta name="claude:search" content="A one-page academic website for a PhD student in synthetic organic chemistry who designs short-wave infrared dyes. It opens on the drawn structure of an aza-BODIPY dye, with ring molecules drifting over a dark honeycomb background, then an interactive absorption spectrum. Periodic-table tiles mark the sections for presentations, experience, awards, skills and contact. A chemistry-themed personal homepage or online CV.">
 <meta name="description" content="Saswat Kumar Parija, PhD student in Applied Chemistry at Kyushu University, working on short-wave infrared (SWIR) aza-BODIPY dyes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#110c14);--ink:light-dark(#17121a,#efe9f0);--soft:light-dark(#5b5360,#b3a9b7);
---line:light-dark(#e7e1e8,#2c2331);--card:light-dark(#faf7fa,#1a131e);
---acc:light-dark(#c2185b,#ff5c8a);--night:#140b18;--glow:#ff3d6e}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0d0811;--panel:#150d1a;--ink:#f6eef6;--soft:#b9a8be;--line:#38263f;--acc:#ff5c8a;--warm:#ffb48a;
+--head:Spectral,Georgia,serif;--body:Figtree,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:24px}
-h3{font-size:22px;margin-bottom:6px}
-a{color:var(--acc)}
-p{margin:0 0 14px;max-width:68ch}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.band+.band{border-top:1px solid var(--line)}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{margin:0;color:var(--ink);font:16.5px/1.65 var(--body);overflow-x:clip;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='180'%3E%3Cpath d='M52 0v30L0 60v60l52 30v30M52 30l52 30v60l-52 30' fill='none' stroke='%23fff' stroke-opacity='.045'/%3E%3C/svg%3E"),var(--bg)}
+a{color:var(--acc)}p{margin:0 0 14px;max-width:70ch}
+h1,h2,h3{margin:0;line-height:1.2}
+h1,h2,h3{font-family:var(--head);font-weight:600}
+h3{font-size:21px}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #ffd6e0;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto}
+section,footer{padding:0 max(5vw,16px)}
+section{padding-block:clamp(36px,5vw,64px)}
+.c{color:var(--soft);font-weight:500;font-size:15px;margin:0 0 12px}
 
-nav{position:sticky;top:0;z-index:5;background:var(--night);color:#fff;padding:0 max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
-nav .me{font-family:Newsreader,Georgia,serif;font-size:20px;font-weight:600;color:#fff;text-decoration:none;flex:none}
-nav .links{display:flex;gap:18px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
-nav .links a{color:#d8cbdc;text-decoration:none;font-size:15px;flex:none;padding:16px 0}
-nav .links a:hover,nav .links a:focus-visible{color:#fff}
+nav{position:sticky;top:0;z-index:5;background:#0d0811f2;border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.me{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:600 20px var(--head);padding:12px 0}
+#links{display:flex;gap:22px}
+#links a{color:var(--soft);text-decoration:none;font-size:15px;padding:18px 0}
+#links a:hover,#links a[aria-current]{color:var(--ink)}
+#links a[aria-current]{box-shadow:inset 0 -2px var(--acc)}
+#menu{display:none;width:48px;height:44px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);padding:0}
+#menu svg{display:block;margin:auto}
+#bar{position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--acc);transform:scaleX(0);transform-origin:0 0}
 
-header{background:var(--night);color:#f6eef6;padding-top:clamp(28px,5vw,64px);padding-bottom:0}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-header h1{font-size:clamp(40px,6vw,64px);margin-bottom:14px}
-.role{font-size:18px;color:#e6d6e8;margin-bottom:18px}
-.role b{color:#fff;font-weight:600}
-header p{color:#cdbfd1}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
-.btn.main{background:var(--glow);color:#1a0610}
-.btn.ghost{border:1px solid #5d4763;color:#f6eef6}
-.btn:focus-visible,nav a:focus-visible,a:focus-visible{outline:2px solid #ffb3c6;outline-offset:3px}
-.spec{width:100%;height:clamp(240px,30vw,340px);display:block}
-.spec text{font:13px Inter,system-ui,sans-serif}
-.note{font-size:13px;color:#9f8fa5;margin:6px 0 0;text-align:right}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#33223a;margin-top:clamp(28px,4vw,48px);border-top:1px solid #33223a}
-.strip div{background:var(--night);padding:20px 4px 24px}
-.strip b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(24px,3vw,32px);color:#fff;font-weight:600}
-.strip span{font-size:14px;color:#b9a8be}
+#top{position:relative;padding-block:clamp(20px,4vw,44px)}
+#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+figure{margin:0}
+#mol{display:block;width:100%;max-height:350px;overflow:visible;filter:drop-shadow(0 0 22px #ff3d6e55)}
+#mol line{stroke-width:3;stroke-linecap:round;stroke-dasharray:1;animation:grow 1.4s ease-out both}
+#mol text{font:600 24px var(--body);text-anchor:middle;animation:show .8s 1s both}
+@keyframes grow{from{stroke-dashoffset:1}}@keyframes show{from{opacity:0}}
+figcaption{font-size:14px;color:var(--soft);text-align:center;margin-top:6px}
+.lab{position:relative;background:#150d1af2;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.6vw,30px);margin-top:clamp(24px,4vw,44px)}
+.lab h2{font-size:26px;margin-bottom:4px}h1{font-size:clamp(40px,5.6vw,64px);line-height:1.05;margin-bottom:12px}
+.role{font:500 clamp(18px,2vw,22px)/1.5 var(--body);color:var(--acc);min-height:1.5em;margin-bottom:14px}
+.hero p.b{color:#d8cbdc}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #5d4763;border-radius:9px;background:none;color:var(--ink);font:500 15px var(--body);text-decoration:none;transition:border-color .2s,background .2s}
+.btn:hover,.btn[aria-pressed=true]{border-color:var(--acc);background:#ff5c8a1f}
+.btn[hidden]{display:none}
+.spec{width:100%;height:clamp(220px,25vw,290px);display:block;touch-action:pan-y;cursor:crosshair}
+.spec text{font:500 14px var(--body)}
+.tune label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;font-size:14px;color:var(--soft);margin-top:8px}
+.tune output{font:600 15px/1.6 var(--body);font-variant-numeric:tabular-nums;color:var(--ink)}
+.tune input{width:100%;height:44px;margin:0;accent-color:var(--acc)}
+.tune .row{margin-top:0;gap:8px}.tune .btn{padding:0 14px;font-size:14px}
+.note{font-size:13px;color:var(--soft);margin:10px 0 0}
+.hd{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.tile{flex:none;display:grid;align-content:center;width:64px;height:66px;padding:0 9px;border:1.5px solid var(--acc);border-radius:6px;background:#ff5c8a1a;color:var(--acc);font:700 26px/1 var(--head)}
+.tile small{font:500 13px/1.2 var(--body);color:#ff9db8}
+.hd h2{font-size:clamp(28px,3.6vw,38px)}
+.hd::after{content:"";flex:1;height:1px;background:var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.box,.item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,26px)}
+.box .lead{font-size:18px}
+.edu li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.edu li:last-child{border:0}
+.edu .m{color:var(--acc);font-weight:600;font-size:15px}
+small{display:block;font-size:14px;color:var(--soft)}
+.list{display:grid;gap:14px}
+.item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;transition:border-color .2s,transform .2s}
+.item:hover{border-color:var(--acc);transform:translateX(4px)}
+.when{font:600 15px/1.6 var(--body);color:var(--acc)}
+.badge{display:inline-block;margin-top:6px;border:1px solid #7d3552;background:#ff5c8a1a;color:#ff9db8;border-radius:99px;padding:1px 11px;font:500 14px/1.7 var(--body)}
+.badge::first-letter{text-transform:uppercase}
+.when:empty+.badge{margin-top:0}
+.at{color:var(--warm);font-size:15px;margin:4px 0 0}
+.item p.d{color:var(--soft);margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips span{border:1px solid var(--line);border-radius:8px;padding:5px 12px;font-size:15px}
+.chips:last-child{margin:0}
+h2+*{margin-top:0}.gap{margin-top:30px}
+.aw{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.aw li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-weight:500}
+.aw small{font-weight:400;margin-top:4px}
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.ct>*{position:relative}
+.ct a{display:block;height:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere;transition:border-color .2s}
+.ct a:hover{border-color:var(--acc)}
+.ct small{color:var(--acc)}
+#copy{margin-top:10px}
+footer{border-top:1px solid var(--line);padding-block:22px 34px;font-size:14px;color:var(--soft)}
 
-.now{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-bottom:40px}
-.now .lead{font-size:19px;line-height:1.55}
-.facts{border-left:3px solid var(--acc);padding-left:20px;align-self:start}
-.facts div{padding:8px 0;border-bottom:1px solid var(--line)}
-.facts div:last-child{border:0}
-.facts small{display:block;color:var(--soft);font-size:13px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card .when{color:var(--acc);font-size:14px;font-weight:600;margin-bottom:6px}
-.card p{color:var(--soft);font-size:15.5px;margin:8px 0 0}
-
-.tl{display:grid;gap:0}
-.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
-.row:first-child{border-top:1px solid var(--line)}
-.row .when{color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
-.row h3{font-size:20px}
-.row p{color:var(--soft);margin:4px 0 0;font-size:15.5px}
-.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);margin-left:6px}
-
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
-ul.plain{list-style:none;margin:0;padding:0}
-ul.plain li{padding:12px 0;border-bottom:1px solid var(--line)}
-ul.plain li small{display:block;color:var(--soft);font-size:14px}
-.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:18px 20px;color:var(--soft);margin-bottom:28px}
-
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.chips span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:15px}
-.k{font-size:14px;font-weight:600;color:var(--soft);margin:0 0 10px}
-
-#contact{background:var(--night);color:#f6eef6;border:0}
-#contact h2{color:#fff}
-#contact p{color:#cdbfd1}
-.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.cgrid a{display:block;border:1px solid #3b2a42;border-radius:14px;padding:18px 20px;color:#fff;text-decoration:none;min-height:44px}
-.cgrid a small{display:block;color:#b9a8be;font-size:13px;margin-bottom:2px}
-.cgrid a span{overflow-wrap:anywhere}
-.cgrid a:hover{border-color:var(--glow)}
-footer{background:var(--night);color:#8f7f95;font-size:14px;padding:20px max(5vw,16px) 32px;border-top:1px solid #2a1d30}
-
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ @keyframes in{from{opacity:.25;transform:translateY(28px)}}
+ .item,.box,.aw li,.ct>*{animation:in linear;animation-timeline:view();animation-range:entry 0% entry 70%}
+}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media(max-width:820px){
- .hero,.now,.two{grid-template-columns:minmax(0,1fr)}
- .cgrid{grid-template-columns:minmax(0,1fr)}
- .row{grid-template-columns:minmax(0,1fr);gap:2px}
- nav .me{display:none}
- nav .links{margin-left:0}
+ .hero,.two,.ct{grid-template-columns:minmax(0,1fr)}
+ #menu{display:block}
+ #links{display:none;position:absolute;top:60px;left:0;right:0;background:#150d1a;border-bottom:1px solid var(--line);padding:8px max(5vw,16px);flex-direction:column;gap:0}
+ #links.open{display:flex}
+ #links a{padding:12px 0;font-size:16px}
+ #links a[aria-current]{box-shadow:none;color:var(--acc)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:600px){
+ .item{grid-template-columns:minmax(0,1fr);gap:8px}
+ .item>div:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+ .badge{margin:0}
+}
 </style>
 </head>
 <body>
-
 <nav aria-label="Sections">
  <div class="wrap">
-  <a class="me" href="#top">Saswat Kumar Parija</a>
-  <div class="links">
-   <a href="#research">Research</a>
-   <a href="#experience">Experience</a>
+  <a class="me" href="#top"><svg width="26" height="28" viewBox="0 0 26 28" fill="none" stroke="#ff5c8a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 2l10.4 6v12L13 26 2.6 20V8zM13 6.400l6.600 3.800M19.600 17.800L13 21.600M6.400 17.800v-7.600"/></svg>Saswat Parija</a>
+  <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg width="20" height="14" stroke="currentColor" stroke-width="2"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button>
+  <div id="links">
+   <a href="#about">About</a>
    <a href="#presentations">Presentations</a>
+   <a href="#experience">Experience</a>
    <a href="#awards">Awards</a>
    <a href="#skills">Skills</a>
    <a href="#contact">Contact</a>
   </div>
  </div>
+ <div id="bar"></div>
 </nav>
 
-<header class="band" id="top">
- <div class="wrap">
-  <div class="hero">
-   <div>
-    <h1>Saswat Kumar Parija</h1>
-    <div class="role"><b>PhD student, Applied Chemistry</b><br>Shimizu Lab, Graduate School of Engineering, Kyushu University</div>
-    <p>I make dyes that absorb and emit light in the short-wave infrared. My PhD work is the synthesis of SWIR-active aza-BODIPY chromophores and their applications, building on a background in porphyrinoid and BODIPY chemistry.</p>
-    <div class="btns">
-     <a class="btn main" href="CV.pdf">Download CV</a>
-     <a class="btn ghost" href="#contact">Get in touch</a>
-    </div>
-   </div>
-   <figure style="margin:0">
-    <svg class="spec" id="spec" role="img" aria-label="Illustrative absorption and emission bands moving from visible light through NIR-I into the NIR-II and SWIR region"></svg>
-    <figcaption class="note">Illustration of the spectral window, not measured data</figcaption>
-   </figure>
-  </div>
-  <div class="strip">
-   <div><b>MEXT</b><span>Japanese Government doctoral scholarship</span></div>
-   <div><b>SWIR</b><span>Short-wave infrared chromophores</span></div>
-   <div><b>4 labs</b><span>Research groups worked in since 2022</span></div>
-  </div>
- </div>
-</header>
-
 <main>
-<section class="band" id="research">
- <div class="wrap">
-  <h2>Research</h2>
-  <div class="now">
-   <div>
-    <p class="lead">Light in the short-wave infrared travels further through tissue and scatters less than visible light, which makes it attractive for imaging. Small organic dyes that work there are still rare. My PhD project is to design and synthesise aza-BODIPY dyes that do.</p>
-    <p>Day to day that means multistep organic synthesis, purification and structural characterisation, followed by optical studies across the UV, visible and near-infrared.</p>
-   </div>
-   <div class="facts">
-    <div><small>Current project</small>Synthesis of short-wave infrared active aza-BODIPY and their application</div>
-    <div><small>Supervisor</small>Prof. Soji Shimizu</div>
-    <div><small>Since</small>October 2025</div>
-   </div>
-  </div>
-  <p class="k">Earlier projects</p>
-  <div class="cards" id="proj"></div>
- </div>
-</section>
-
-<section class="band" id="experience">
- <div class="wrap">
-  <h2>Experience and education</h2>
-  <div class="tl" id="tl"></div>
- </div>
-</section>
-
-<section class="band" id="presentations">
- <div class="wrap">
-  <h2>Publications and presentations</h2>
-  <div class="empty">Publications will be listed here as they appear.</div>
-  <div class="two">
-   <div>
-    <p class="k">Presentations</p>
-    <ul class="plain" id="talks"></ul>
-   </div>
-   <div>
-    <p class="k">Schools and meetings attended</p>
-    <ul class="plain" id="meet"></ul>
+<section id="top">
+ <canvas id="sky" aria-hidden="true"></canvas>
+ <div class="wrap hero">
+  <div>
+   <h1>Saswat Kumar Parija</h1>
+   <div class="role" id="role">PhD student at Kyushu University</div>
+   <p class="b">I make dyes that absorb and emit light in the short-wave infrared. My PhD work is the synthesis of SWIR-active aza-BODIPY chromophores and their applications.</p>
+   <div class="row">
+    <a class="btn" id="cv" hidden>Download CV</a>
+    <a class="btn" href="#contact" aria-pressed="true">Contact me</a>
+    <a class="btn" href="https://www.linkedin.com/in/saswat-kumar-parija-43367b203">LinkedIn</a>
+    <a class="btn" href="https://github.com/saswat-parija">GitHub</a>
    </div>
   </div>
+  <figure>
+   <svg id="mol" viewBox="-118 -92 236 184" role="img" aria-label="General skeletal structure of an aza-BODIPY dye with substituents R1 and R2"></svg>
+   <figcaption>General structure of aza-BODIPY, the dye family I work on</figcaption>
+  </figure>
+ </div>
+ <div class="wrap lab">
+  <h2>Shift a dye into the infrared</h2>
+  <svg class="spec" id="spec" role="img" aria-label="Illustrative absorption and emission bands of a dye on a scale from 400 to 1700 nm"></svg>
+  <div class="tune">
+   <label for="peak"><span>Move the dye's absorption peak</span><output id="read" for="peak">1080 nm, 1.15 eV, SWIR</output></label>
+   <input type="range" id="peak" min="450" max="1250" step="5" value="1080">
+   <div class="row" id="pre"></div>
+  </div>
+  <p class="note">Illustration with approximate positions, not measured data</p>
  </div>
 </section>
-
-<section class="band" id="awards">
- <div class="wrap">
-  <h2>Awards and scholarships</h2>
-  <ul class="plain" id="aw"></ul>
- </div>
-</section>
-
-<section class="band" id="skills">
- <div class="wrap">
-  <h2>Skills</h2>
-  <div class="two">
-   <div>
-    <p class="k">Characterisation</p>
-    <div class="chips" id="tech"></div>
-    <p class="k">Programming</p>
-    <div class="chips" id="prog"></div>
-   </div>
-   <div>
-    <p class="k">Languages</p>
-    <div class="chips" id="lang"></div>
-    <p class="k">Outside the lab</p>
-    <div class="chips" id="out"></div>
-   </div>
+<section id="about"><div class="wrap">
+ <div class="hd"><div class="tile" aria-hidden="true"><small>95</small>Am</div><h2>About me</h2></div>
+ <div class="two">
+  <div class="box">
+   <p class="c">Current project</p>
+   <p class="lead">Light in the short-wave infrared travels further through tissue and scatters less than visible light, which makes it attractive for imaging. Small organic dyes that work there are still rare. My PhD project is to design and synthesise aza-BODIPY dyes that do.</p>
+   <p>Day to day that means multistep organic synthesis, purification and structural characterisation, followed by optical studies across the UV, visible and near-infrared. I came to it from porphyrinoid and BODIPY chemistry.</p>
+   <p style="margin:0;color:var(--soft)">Shimizu Lab, Graduate School of Engineering, Kyushu University. Supervisor: Prof. Soji Shimizu.</p>
+  </div>
+  <div class="box">
+   <p class="c">Education</p>
+   <ul class="edu" id="edu"></ul>
+   <p class="c" style="margin-top:22px">Research interests</p>
+   <div class="chips" id="int"></div>
   </div>
  </div>
-</section>
+</div></section>
 
-<section class="band" id="contact">
- <div class="wrap">
-  <h2>Contact</h2>
-  <p>I'm happy to hear about collaborations, conferences and research opportunities.</p>
-  <div class="cgrid">
-   <a href="mailto:saswatkparija@gmail.com"><small>Email</small><span>saswatkparija@gmail.com</span></a>
-   <a href="https://www.linkedin.com/in/saswat-kumar-parija-43367b203"><small>LinkedIn</small><span>Saswat Kumar Parija</span></a>
-   <a href="https://github.com/saswat-parija"><small>GitHub</small><span>saswat-parija</span></a>
-  </div>
+<section id="presentations"><div class="wrap">
+ <div class="hd"><div class="tile" aria-hidden="true"><small>59</small>Pr</div><h2 id="pubh">Presentations</h2></div>
+ <div class="list" id="pubs"></div>
+ <p class="c" id="nopub">Publications will be listed here as they appear.</p>
+ <div class="list" id="talks"></div>
+ <div class="box gap">
+  <p class="c">Schools and meetings attended</p>
+  <ul class="edu" id="meet"></ul>
  </div>
-</section>
+</div></section>
+
+<section id="experience"><div class="wrap">
+ <div class="hd"><div class="tile" aria-hidden="true"><small>99</small>Es</div><h2>Experience</h2></div>
+ <div class="list" id="exp"></div>
+</div></section>
+
+<section id="awards"><div class="wrap">
+ <div class="hd"><div class="tile" aria-hidden="true"><small>79</small>Au</div><h2>Awards</h2></div>
+ <ul class="aw" id="aw"></ul>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <div class="hd"><div class="tile" aria-hidden="true"><small>16</small>S</div><h2>Skills</h2></div>
+ <div class="two" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
+  <div class="box"><p class="c">Characterisation</p><div class="chips" id="tech"></div><p class="c">Programming</p><div class="chips" id="prog"></div></div>
+  <div class="box"><p class="c">Languages</p><div class="chips" id="lang"></div><p class="c">Outside the lab</p><div class="chips" id="hob"></div></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <div class="hd"><div class="tile" aria-hidden="true"><small>27</small>Co</div><h2>Contact</h2></div>
+ <p>I'm happy to hear about collaborations, conferences and research opportunities.<span id="clock"></span></p>
+ <div class="ct">
+  <div><a href="mailto:saswatkparija@gmail.com"><small>Email</small>saswatkparija@gmail.com</a></div>
+  <div><a href="https://www.linkedin.com/in/saswat-kumar-parija-43367b203"><small>LinkedIn</small>Saswat Kumar Parija</a></div>
+  <div><a href="https://github.com/saswat-parija"><small>GitHub</small>saswat-parija</a></div>
+ </div>
+ <button class="btn" id="copy" type="button"><span id="copyt">Copy email address</span></button>
+</div></section>
 </main>
-
 <footer><div class="wrap">© <span id="yr">2026</span> Saswat Kumar Parija · Fukuoka, Japan</div></footer>
 
 <script>
 {
-const projects=[
- ["2023 to 2025","Terphenyl-embedded calixphyrin dimers","M.Sc. thesis, Prof. A. Srinivasan's lab. Synthesis of (o-p-o) terphenyl embedded calixphyrin dimers and their BODIPY complexes."],
- ["Summer 2024","Re(V)Cd(II) coordination polymer","Prof. Masaaki Ohba's lab. Guest responsivity in a one-dimensional Re(V)Cd(II) coordination polymer and its use for room-temperature ammonia storage."],
- ["Summer 2023","Light-responsive chiral switches","Prof. Soumen De's lab. Synthesis and operation of azo-BINOL bipyridine chiral switches and their application as molecular scissors."],
- ["Summer 2022","Carbahomoporphyrinoid dimers","Prof. A. Srinivasan's lab. Synthesis and coordination of an (m-o-m) terphenyl embedded carbahomoporphyrinoid dimer."]
-];
-const tl=[
- ["Oct 2025 to now","PhD, Applied Chemistry","Kyushu University, Graduate School of Engineering. MEXT scholar.","Education"],
- ["Jun 2024 to Oct 2025","AI Trainer, OpenAI","Wrote expert-level chemistry questions used to evaluate AI models.","Work"],
- ["2020 to 2025","Integrated M.Sc., Chemistry","National Institute of Science Education and Research (NISER), School of Chemical Sciences. CGPA 8.5 / 10.","Education"],
- ["2022 to 2024","Summer research fellowships","Three summer projects in the labs of Prof. A. Srinivasan, Prof. Soumen De and Prof. Masaaki Ohba.","Research"]
-];
+/* ---------- Your content: edit here ---------- */
+// To show the "Download CV" button, put your CV next to this page and set its file name, e.g. "CV.pdf"
+const cvFile="";
+const roles=["PhD student at Kyushu University","Synthetic organic chemist","SWIR dye designer","MEXT scholar"];
+// Publications: ["2027","journal","Title","Authors","Journal name, 2027","https://doi.org/..."]
+const publications=[];
 const talks=[
- ["Poster","Chemical Society of Japan Kyushu Branch Forum, 2026"],
- ["Talk","Summer research findings, School of Chemistry, IISER Thiruvananthapuram"],
- ["Talk","Gold nanoparticles, School of Chemical Sciences student seminar, NISER"]
+ ["2026","poster","Chemical Society of Japan Kyushu Branch Forum",""],
+ ["","talk","Summer research findings","School of Chemistry, IISER Thiruvananthapuram"],
+ ["","talk","Gold nanoparticles","Student seminar, School of Chemical Sciences, NISER"]
+];
+const edu=[
+ ["2025 to now","PhD, Applied Chemistry","Kyushu University"],
+ ["2020 to 2025","Integrated M.Sc., Chemistry","National Institute of Science Education and Research (NISER). CGPA 8.5 / 10"]
+];
+const experience=[
+ ["Oct 2025 to now","PhD","SWIR-active aza-BODIPY dyes","Shimizu Lab, Kyushu University. Prof. Soji Shimizu","Synthesis of short-wave infrared active aza-BODIPY and their application. Funded by a MEXT scholarship."],
+ ["Jun 2024 to Oct 2025","work","AI Trainer","OpenAI","Wrote expert-level chemistry questions used to evaluate AI models."],
+ ["2023 to 2025","thesis","Terphenyl-embedded calixphyrin dimers","M.Sc. thesis, Prof. A. Srinivasan's lab","Synthesis of (o-p-o) terphenyl embedded calixphyrin dimers and their BODIPY complexes."],
+ ["Summer 2024","fellowship","Re(V)Cd(II) coordination polymer","Prof. Masaaki Ohba's lab","Guest responsivity in a one-dimensional Re(V)Cd(II) coordination polymer and its use for room-temperature ammonia storage."],
+ ["Summer 2023","fellowship","Light-responsive chiral switches","Prof. Soumen De's lab","Synthesis and operation of azo-BINOL bipyridine chiral switches and their application as molecular scissors."],
+ ["Summer 2022","fellowship","Carbahomoporphyrinoid dimers","Prof. A. Srinivasan's lab","Synthesis and coordination of an (m-o-m) terphenyl embedded carbahomoporphyrinoid dimer."]
 ];
 const meet=[
- ["Summer Meet, International Conference on Porphyrins and Phthalocyanines","July 2024"],
- ["HBNI Interaction Meeting","January 2023"],
- ["CECAM Virtual Winter School on Computational Chemistry","February 2022"],
- ["International Conference on Main Group Molecules to Materials, NISER","December 2021"]
+ ["Jul 2024","Summer Meet, International Conference on Porphyrins and Phthalocyanines"],
+ ["Jan 2023","HBNI Interaction Meeting"],
+ ["Feb 2022","CECAM Virtual Winter School on Computational Chemistry"],
+ ["Dec 2021","International Conference on Main Group Molecules to Materials, NISER"]
 ];
 const awards=[
  ["MEXT Scholarship for doctoral education","Government of Japan"],
@@ -262,50 +266,159 @@ const awards=[
  ["NRTS Scholarship, 2015 to 2017","Board of Secondary Education, Odisha"],
  ["PSMS Scholarship, 2016 to 2017","Board of Secondary Education, Odisha"]
 ];
-const chips=(id,a)=>{document.getElementById(id).innerHTML=a.map(x=>`<span>${x}</span>`).join('')};
-document.getElementById('proj').innerHTML=projects.map(p=>`<div class="card"><div class="when">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
-document.getElementById('tl').innerHTML=tl.map(r=>`<div class="row"><div class="when">${r[0]}</div><div><h3>${r[1]}<span class="tag">${r[3]}</span></h3><p>${r[2]}</p></div></div>`).join('');
-document.getElementById('talks').innerHTML=talks.map(t=>`<li><small>${t[0]}</small>${t[1]}</li>`).join('');
-document.getElementById('meet').innerHTML=meet.map(t=>`<li><small>${t[1]}</small>${t[0]}</li>`).join('');
-document.getElementById('aw').innerHTML=awards.map(t=>`<li>${t[0]}<small>${t[1]}</small></li>`).join('');
-chips('tech',['NMR','UV-Vis-NIR','Fluorescence','IR','EPR','Mass spectrometry','Single-crystal X-ray diffraction']);
-chips('prog',['Python','C','LaTeX']);
-chips('lang',['Odia (native)','English (fluent)','Hindi (fluent)','Japanese (beginner)']);
-chips('out',['Badminton','Chess','Astronomy','Robotics']);
-document.getElementById('yr').textContent=new Date().getFullYear();
+const chips={
+ int:["SWIR dyes","aza-BODIPY","Porphyrinoids","Organic synthesis"],
+ tech:["NMR","UV-Vis-NIR","Fluorescence","IR","EPR","Mass spectrometry","Single-crystal X-ray diffraction"],
+ prog:["Python","C","LaTeX"],
+ lang:["Odia (native)","English (fluent)","Hindi (fluent)","Japanese (beginner)"],
+ hob:["Badminton","Chess","Astronomy","Robotics"]
+};
+/* ---------- End of content ---------- */
 
-const svg=document.getElementById('spec');
-const NS='http://www.w3.org/2000/svg';
+const $=id=>document.getElementById(id),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fill=(id,a,f)=>{$(id).innerHTML=a.map(f).join('')};
+const card=(when,tag,title,at,text,link)=>`<div class="item"><div><div class="when">${when}</div><span class="badge">${tag}</span></div><div><h3>${title}</h3>${at?`<p class="at">${at}</p>`:''}${text?`<p class="d">${text}</p>`:''}${link?`<div class="row"><a class="btn" href="${link}">DOI</a></div>`:''}</div></div>`;
+fill('pubs',publications,p=>card(p[0],p[1],p[2],p[4],p[3],p[5]));
+if(publications.length){$('nopub').textContent='Presentations';$('nopub').style.marginTop='30px';$('pubh').textContent='Publications'}
+fill('talks',talks,t=>card(...t));
+fill('exp',experience,e=>card(...e));
+fill('edu',edu,e=>`<li><span class="m">${e[0]}</span><div>${e[1]}<small>${e[2]}</small></div></li>`);
+fill('meet',meet,e=>`<li><span class="m">${e[0]}</span><div>${e[1]}</div></li>`);
+fill('aw',awards,a=>`<li>${a[0]}<small>${a[1]}</small></li>`);
+for(const k in chips)fill(k,chips[k],x=>`<span>${x}</span>`);
+$('yr').textContent=new Date().getFullYear();
+if(cvFile){$('cv').href=cvFile;$('cv').hidden=false}
+const tick=()=>{$('clock').textContent=` It's ${new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tokyo',weekday:'long',hour:'2-digit',minute:'2-digit'}).format(new Date())} in Fukuoka.`};
+tick();setInterval(tick,15000);
+$('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('saswatkparija@gmail.com');$('copyt').textContent='Copied'}catch{$('copyt').textContent='Could not copy'}
+ setTimeout(()=>{$('copyt').textContent='Copy email address'},1800);
+});
+
+// Roles fade from one to the next
+if(!still){
+ let r=0;
+ setInterval(()=>{r=(r+1)%roles.length;$('role').animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=()=>{$('role').textContent=roles[r];$('role').animate([{opacity:0},{opacity:1}],{duration:300})}},3600);
+}
+
+// General aza-BODIPY structure, built from ring geometry. One bond length = 1 unit.
+{
+ const A={Nm:[0,-1],aL:[-.866,-.5],NL:[-.866,.5],B:[0,1],NR:[.866,.5],aR:[.866,-.5],
+  c1:[-1.817,-.809],c2:[-2.405,0],c3:[-1.817,.809],c7:[1.817,-.809],c6:[2.405,0],c5:[1.817,.809],F1:[-.62,1.86],F2:[.62,1.86]};
+ const hex=[0,0],pL=[-1.554,0],pR=[1.554,0],core='#ff5c8a',ring='#cdbfd1';
+ // [from, to, colour, centre of the ring holding the second line of a double bond]
+ const bonds=[['Nm','aL',core],['Nm','aR',core,hex],['aL','NL',core],['aR','NR',core],['NL','B',core],['NR','B',core],
+  ['aL','c1',core,pL],['c1','c2',core],['c2','c3',core,pL],['c3','NL',core],['aR','c7',core],['c7','c6',core,pR],['c6','c5',core],['c5','NR',core,pR],['B','F1',core],['B','F2',core]];
+ // Substituents: R1 on the carbons beside the aza nitrogen side, R2 on the carbons beside the N-B nitrogens
+ for(const [k,p,r] of [['c1',pL,'Ra'],['c7',pR,'Rb'],['c3',pL,'Rc'],['c5',pR,'Rd']]){
+  const a=A[k],l=Math.hypot(a[0]-p[0],a[1]-p[1]);
+  A[r]=[a[0]+(a[0]-p[0])/l*1.05,a[1]+(a[1]-p[1])/l*1.05];bonds.push([k,r,ring]);
+ }
+ const label={Nm:['N','#9db8ff'],NL:['N','#9db8ff'],NR:['N','#9db8ff','+'],B:['B','#ffb48a','−'],F1:['F','#7fe0b4'],F2:['F','#7fe0b4'],Ra:['R','#f6eef6','1'],Rb:['R','#f6eef6','1'],Rc:['R','#f6eef6','2'],Rd:['R','#f6eef6','2']};
+ const S=40,line=(a,b,c,s,e)=>{const d=[b[0]-a[0],b[1]-a[1]];return `<line pathLength="1" stroke="${c}" x1="${(a[0]+d[0]*s)*S}" y1="${(a[1]+d[1]*s)*S}" x2="${(b[0]-d[0]*e)*S}" y2="${(b[1]-d[1]*e)*S}"/>`};
+ $('mol').innerHTML=bonds.map(([i,j,c,m])=>{
+  const a=A[i],b=A[j],s=label[i]?.30:0,e=label[j]?.30:0;let out=line(a,b,c,s,e);
+  if(m){const q=[(a[0]+b[0])/2,(a[1]+b[1])/2],l=Math.hypot(m[0]-q[0],m[1]-q[1]),o=[(m[0]-q[0])/l*.17,(m[1]-q[1])/l*.17];
+   out+=line([a[0]+o[0],a[1]+o[1]],[b[0]+o[0],b[1]+o[1]],c,Math.max(s,.14),Math.max(e,.14))}
+  return out}).join('')+Object.entries(label).map(([k,[t,c,q]])=>`<text x="${A[k][0]*S}" y="${A[k][1]*S+8}" fill="${c}">${t}</text>${q?`<text x="${A[k][0]*S+(k==='B'?17:15)}" y="${A[k][1]*S+(k==='B'?6:-6)}" fill="${c}" style="font-size:16px">${q}</text>`:''}`).join('');
+}
+// Spectrum
+const svg=$('spec'),NS='http://www.w3.org/2000/svg';
 const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
 const band=(x,c,w)=>Math.exp(-(((x-c)/w)**2));
+// Illustrative dye shapes: [absorption peak, band width, shift to emission], blended in between
+const shapes=[[450,32,14],[500,35,15],[650,48,32],[1080,150,180],[1250,165,200]];
+const shape=p=>{let i=1;while(i<shapes.length-1&&p>shapes[i][0])i++;const a=shapes[i-1],b=shapes[i],k=(p-a[0])/(b[0]-a[0]);return [a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]};
+const region=n=>n<700?'visible':n<1000?'NIR-I':'SWIR';
+const say=n=>`${Math.round(n)} nm, ${(1239.84/n).toFixed(2)} eV, ${region(n)}`;
+let peak=1080,probe=null;
 function draw(){
- const W=svg.clientWidth||600,H=svg.clientHeight||300;
+ const W=svg.clientWidth||600,H=svg.clientHeight||280;
  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML='';
- const L=8,R=W-8,T=24,B=H-44,x0=400,x1=1700;
- const X=n=>L+(n-x0)/(x1-x0)*(R-L);
+ const L=8,R=W-8,T=26,B=H-40,x0=400,x1=1700,X=n=>L+(n-x0)/(x1-x0)*(R-L);
  const defs=el('defs',{});
- const g=el('linearGradient',{id:'gv',x1:0,x2:1,y1:0,y2:0});
- [[0,'#6b3cff'],[.12,'#2f7bff'],[.28,'#22c39a'],[.44,'#f5d33b'],[.6,'#ff8a2a'],[.8,'#ff3d3d'],[1,'#a3123a']].forEach(([o,c])=>g.appendChild(el('stop',{offset:o,'stop-color':c})));
- const gi=el('linearGradient',{id:'gi',x1:0,x2:1,y1:0,y2:0});
- [[0,'#a3123a'],[.35,'#5c0d2e'],[1,'#2a0a22']].forEach(([o,c])=>gi.appendChild(el('stop',{offset:o,'stop-color':c})));
- const ga=el('linearGradient',{id:'ga',x1:0,x2:0,y1:0,y2:1});
- ga.appendChild(el('stop',{offset:0,'stop-color':'#ff3d6e','stop-opacity':.55}));ga.appendChild(el('stop',{offset:1,'stop-color':'#ff3d6e','stop-opacity':0}));
- defs.append(g,gi,ga);svg.appendChild(defs);
- svg.appendChild(el('rect',{x:X(400),y:B,width:X(700)-X(400),height:10,fill:'url(#gv)',rx:2}));
- svg.appendChild(el('rect',{x:X(700),y:B,width:R-X(700),height:10,fill:'url(#gi)',rx:2}));
- [[1000,'#3a2741'],[1350,'#3a2741']].forEach(([n,c])=>svg.appendChild(el('line',{x1:X(n),x2:X(n),y1:T,y2:B,stroke:c,'stroke-dasharray':'3 5'})));
- const curve=(c,w,h,fill,stroke)=>{let d=`M${L},${B}`;for(let n=x0;n<=x1;n+=5)d+=`L${X(n).toFixed(1)},${(B-h*(B-T)*band(n,c,w)).toFixed(1)}`;d+=`L${R},${B}Z`;svg.appendChild(el('path',{d,fill,stroke,'stroke-width':2.5,'stroke-linejoin':'round'}))};
- curve(1080,150,.9,'url(#ga)','#ff3d6e');
- curve(1260,170,.62,'none','#ffb3c6');
+ const grad=(id,dir,stops)=>{const g=el('linearGradient',{id,x1:0,y1:0,x2:dir?0:1,y2:dir?1:0});stops.forEach(([o,c,a=1])=>g.appendChild(el('stop',{offset:o,'stop-color':c,'stop-opacity':a})));defs.appendChild(g)};
+ grad('gv',0,[[0,'#6b3cff'],[.12,'#2f7bff'],[.28,'#22c39a'],[.44,'#f5d33b'],[.6,'#ff8a2a'],[.8,'#ff3d3d'],[1,'#a3123a']]);
+ grad('gi',0,[[0,'#a3123a'],[.35,'#5c0d2e'],[1,'#2a0a22']]);
+ grad('ga',1,[[0,'#ff3d6e',.55],[1,'#ff3d6e',0]]);
+ svg.appendChild(defs);
+ svg.appendChild(el('rect',{x:X(400),y:B,width:X(700)-X(400),height:9,fill:'url(#gv)'}));
+ svg.appendChild(el('rect',{x:X(700),y:B,width:R-X(700),height:9,fill:'url(#gi)'}));
+ for(const n of [700,1000])svg.appendChild(el('line',{x1:X(n),x2:X(n),y1:T,y2:B,stroke:'#4a3452','stroke-dasharray':'3 5'}));
+ const curve=(c,w,h,fill,stroke)=>{let d='';for(let n=x0;n<=x1;n+=4)d+=`${d?'L':'M'}${X(n).toFixed(1)},${(B-h*(B-T)*band(n,c,w)).toFixed(1)}`;
+  if(fill)svg.appendChild(el('path',{d:d+`L${R},${B}L${L},${B}Z`,fill}));
+  svg.appendChild(el('path',{d,fill:'none',stroke,'stroke-width':2.5,'stroke-linejoin':'round'}))};
  const lab=(t,x,y,f,a)=>{const e=el('text',{x,y,fill:f,'text-anchor':a||'middle'});e.textContent=t;svg.appendChild(e)};
- lab('Visible',X(550),B+30,'#cdbfd1');
- lab('NIR-I',X(850),B+30,'#cdbfd1');
- lab('NIR-II / SWIR',X(1350),B+30,'#ffb3c6');
- lab('Absorption',X(1080),T+ (B-T)*.1 - 6,'#ff8fab');
- lab('Emission',Math.min(X(1330),R-34),B-(B-T)*.62*band(1330,1260,170)-10,'#ffd6e0');
- if(W>420){lab('400 nm',L,B-8,'#8f7f95','start');lab('1700 nm',R,B-8,'#8f7f95','end')}
+ const [w,shift]=shape(peak),em=peak+shift,ew=w*1.13;
+ curve(peak,w,.88,'url(#ga)','#ff3d6e');curve(em,ew,.6,'','#ffb3c6');
+ lab('Visible',X(550),B+28,'#cdbfd1');lab('NIR-I',X(850),B+28,'#cdbfd1');lab('SWIR',X(1350),B+28,'#ffb3c6');
+ if(probe===null)lab('Absorption',Math.max(X(peak),L+42),T+(B-T)*.12-8,'#ff8fab');
+ const ex=Math.min(X(em+ew*.45)+8,R-68),en=x0+(ex-L)/(R-L)*(x1-x0);
+ lab('Emission',ex,B-(B-T)*.6*band(en,em,ew)-8,'#ffd6e0','start');
+ if(probe!==null){
+  svg.appendChild(el('line',{x1:X(probe),x2:X(probe),y1:T-6,y2:B+9,stroke:'#fff','stroke-width':1.5}));
+  lab(say(probe),Math.min(Math.max(X(probe),L+100),R-100),14,'#fff');
+ }
 }
+const presets=[['BODIPY ~500 nm',500],['aza-BODIPY ~650 nm',650],['SWIR target',1080]];
+fill('pre',presets,p=>`<button type="button" class="btn" data-n="${p[1]}">${p[0]}</button>`);
+let run=0;
+function setPeak(n){
+ peak=n;$('peak').value=n;$('read').textContent=say(n);$('peak').setAttribute('aria-valuetext',say(n));
+ for(const b of $('pre').children)b.setAttribute('aria-pressed',Math.abs(b.dataset.n-n)<1);
+ draw();
+}
+function glide(to,ms,from=peak){
+ const id=++run;if(still)return setPeak(to);
+ let t0;requestAnimationFrame(function step(t){
+  if(id!==run)return;t0??=t;
+  const k=Math.min((t-t0)/ms,1),e=k<.5?4*k**3:1-((2-2*k)**3)/2;
+  setPeak(from+(to-from)*e);if(k<1)requestAnimationFrame(step);
+ });
+}
+$('peak').addEventListener('input',e=>{run++;setPeak(+e.target.value)});
+$('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b)glide(+b.dataset.n,900)});
+svg.addEventListener('pointermove',e=>{const r=svg.getBoundingClientRect();probe=Math.min(1700,Math.max(400,400+(e.clientX-r.left-8)/(r.width-16)*1300));draw()});
+svg.addEventListener('pointerleave',()=>{probe=null;draw()});
 const ro=new ResizeObserver(draw);ro.observe(svg);
+setPeak(1080);if(!still)glide(1080,2600,500);
+
+// Benzene and naphthalene rings drifting behind the opening section
+const cv=$('sky'),cx=cv.getContext('2d'),h=.866;
+const benz={b:[[0,-1,h,-.5,1],[h,-.5,h,.5],[h,.5,0,1,1],[0,1,-h,.5],[-h,.5,-h,-.5,1],[-h,-.5,0,-1]].map(b=>[...b.slice(0,4),b[4]?[0,0]:0])};
+const naph={b:[[0,-.5,0,.5,[h,0]],...[-1,1].flatMap(s=>[[0,-.5,s*h,-1],[s*h,-1,s*2*h,-.5,[s*h,0]],[s*2*h,-.5,s*2*h,.5],[s*2*h,.5,s*h,1,[s*h,0]],[s*h,1,0,.5]])]};
+const drift=Array.from({length:12},(_,i)=>({m:i%3?benz:naph,x:(i*.37+.05)%1,y:(i*.61+.08)%1,s:16+i*7%17,r:i,v:(i%2?1:-1)*(.006+i%4*.002),w:(i%2?1:-1)*.12,c:['#ff5c8a','#9db8ff','#7fe0b4','#ffb48a'][i%4]}));
+let seen=true,last=0,frame=0;
+function sky(t){
+ frame=0;const W=cv.clientWidth,H=cv.clientHeight,q=Math.min(devicePixelRatio||1,2),dt=Math.min((t-last)/1000,.05);last=t;
+ if(cv.width!==Math.round(W*q)||cv.height!==Math.round(H*q)){cv.width=Math.round(W*q);cv.height=Math.round(H*q)}
+ cx.setTransform(q,0,0,q,0,0);cx.clearRect(0,0,W,H);cx.globalAlpha=.15;cx.lineCap='round';
+ for(const o of drift){
+  if(!still){o.x+=o.v*dt;o.r+=o.w*dt;o.x=o.x>1.1?-.1:o.x<-.1?1.1:o.x}
+  cx.save();cx.translate(o.x*W,o.y*H);cx.rotate(o.r);cx.scale(o.s,o.s);cx.lineWidth=1.6/o.s;cx.strokeStyle=o.c;cx.beginPath();
+  for(const [x1,y1,x2,y2,m] of o.m.b){
+   cx.moveTo(x1,y1);cx.lineTo(x2,y2);
+   if(m){const f=.78;cx.moveTo(m[0]+(x1-m[0])*f,m[1]+(y1-m[1])*f);cx.lineTo(m[0]+(x2-m[0])*f,m[1]+(y2-m[1])*f)}
+  }
+  cx.stroke();cx.restore();
+ }
+ if(seen&&!still)frame=requestAnimationFrame(sky);
+}const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen&&!frame)frame=requestAnimationFrame(sky)});io.observe(cv);
+
+// Navigation
+const links=[...document.querySelectorAll('#links a')];
+const menu=o=>{$('links').classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o)};
+$('menu').addEventListener('click',()=>menu(!$('links').classList.contains('open')));
+$('links').addEventListener('click',()=>menu(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+function spy(){
+ const max=document.documentElement.scrollHeight-innerHeight;
+ $('bar').style.transform=`scaleX(${max>0?scrollY/max:0})`;
+ let on=links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.35).pop();
+ if(max>0&&scrollY>=max-4)on=links.at(-1);
+ links.forEach(a=>a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
 }
 </script>
 </body>
